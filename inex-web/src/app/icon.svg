@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="inexBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="472" height="472" rx="122" fill="url(#inexBg)"/>
+  <rect x="130" y="102" width="234" height="108" rx="34" fill="#34d399"/>
+  <rect x="94" y="148" width="324" height="234" rx="48" fill="#ffffff"/>
+  <rect x="328" y="222" width="104" height="86" rx="42" fill="#4f46e5"/>
+  <circle cx="372" cy="265" r="22" fill="#34d399"/>
+  <rect x="144" y="274" width="34" height="58" rx="14" fill="#c7d2fe"/>
+  <rect x="196" y="242" width="34" height="90" rx="14" fill="#818cf8"/>
+  <rect x="248" y="206" width="34" height="126" rx="14" fill="#4f46e5"/>
+</svg>
